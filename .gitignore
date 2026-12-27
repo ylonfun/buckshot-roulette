@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+runs/
+arena/pending.*
+arena/reply.json
+arena/traj*.jsonl
+
+# Local tools / browser profiles / screenshots
+_cdp*/
+*.pt
+*.log
+.DS_Store
+Thumbs.db

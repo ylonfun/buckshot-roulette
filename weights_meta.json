@@ -1,0 +1,77 @@
+{
+ "use_gru": false,
+ "depth": 0,
+ "hidden": 96,
+ "gru": 32,
+ "obs_dim": 33,
+ "n_actions": 11,
+ "episodes": 20000,
+ "winrate_heuristic": 0.798,
+ "shapes": [
+  {
+   "name": "scalar.0.weight",
+   "shape": [
+    96,
+    26
+   ]
+  },
+  {
+   "name": "scalar.0.bias",
+   "shape": [
+    96
+   ]
+  },
+  {
+   "name": "shell_mlp.0.weight",
+   "shape": [
+    32,
+    14
+   ]
+  },
+  {
+   "name": "shell_mlp.0.bias",
+   "shape": [
+    32
+   ]
+  },
+  {
+   "name": "fuse.0.weight",
+   "shape": [
+    96,
+    128
+   ]
+  },
+  {
+   "name": "fuse.0.bias",
+   "shape": [
+    96
+   ]
+  },
+  {
+   "name": "pi.weight",
+   "shape": [
+    11,
+    96
+   ]
+  },
+  {
+   "name": "pi.bias",
+   "shape": [
+    11
+   ]
+  },
+  {
+   "name": "v.weight",
+   "shape": [
+    1,
+    96
+   ]
+  },
+  {
+   "name": "v.bias",
+   "shape": [
+    1
+   ]
+  }
+ ]
+}

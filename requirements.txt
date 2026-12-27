@@ -1,0 +1,5 @@
+# 恶魔轮盘训练依赖
+# 装法（CPU 版足够，这个网络只有约 5 万参数）：
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.6
+numpy>=1.26
