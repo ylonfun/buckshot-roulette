@@ -67,7 +67,6 @@ index.html               Playable single-file build (open in browser)
 page_template.html       Source template for the page (HTML/CSS/JS)
 scene_block.js           Scene / canvas rendering block used by the template
 build_page.py            Inline weights + metadata into page_template.html -> index.html
-assets/cellar.jpg        Background texture used by the build
 
 game.py                  Rule engine + 33-dim observation encoder (no dependencies)
 agent.py                 Actor-Critic network (shared trunk + policy/value heads)
@@ -148,9 +147,10 @@ The long-form write-ups, kept in their original language:
 ## Credits & disclaimer
 
 - Rules follow a teaching adaptation used in [CS 463G/663 HW6](https://functionadvanced.github.io/CS_463G_663/homeworks/hw6.html); the engine here is an original implementation written from scratch.
-- Inspired by *Buckshot Roulette* by Mike Klubnika. This is a non-commercial, fan-made educational project and is not affiliated with or endorsed by the original author.
+- Inspired by *Buckshot Roulette* by Mike Klubnika. This is a non-commercial, fan-made educational project and is not affiliated with or endorsed by the original author. No source code, art, audio or other assets from the original game are used. See [`NOTICE.md`](NOTICE.md) for the full attribution and takedown policy.
 - Fonts are loaded from an external stylesheet when online; the game remains fully playable offline.
 
 ## License
 
 [MIT](LICENSE)
+

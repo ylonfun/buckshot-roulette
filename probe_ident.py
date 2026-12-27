@@ -13,7 +13,7 @@ from collections import Counter
 import numpy as np
 import torch
 
-sys.path.insert(0, r"D:\Duobao-workpalce\yiyou\buckshot-roulette")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 from agent import ActorCritic
 from archetypes import Style, StyleBot, PRESETS, random_style
 from game import BuckshotGame, N_ACTIONS, Act
@@ -127,3 +127,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

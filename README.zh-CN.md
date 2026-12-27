@@ -92,7 +92,7 @@ python evolve.py --gens 4 --episodes 3000 --init runs\selfplay-20k\agent.pt --ou
 
 ```powershell
 conda activate pytorch
-cd D:\Duobao-workpalce\yiyou\buckshot-roulette
+cd buckshot-roulette-github
 
 python game.py                                  # 规则自检
 python train.py --episodes 20000                # 训练
@@ -598,3 +598,4 @@ if anchor_lambda > 0:
 1. **观察层的「无弹 vs 未知」混淆**：弹仓 7 个槽里"已打空"和"不知道"都是 −1，网络数不出还剩几发。改成 −2 后 BC 的 CE 从 0.579 降到 0.543，但对胜率没影响，需要连带改网页前向，暂缓。
 2. **ExIt / 搜索蒸馏**：把 `solver.py` 加深到 2–3 步，用它生成策略目标再蒸馏回网络（AlphaZero 的路子）。这是唯一还能系统性提升决策质量的方向，但要重写训练目标。
 3. **多人局（3–5 人）**：33 维只描述一个对手，多人局里其他对手不可见。要扩到 40+ 维并重训。
+

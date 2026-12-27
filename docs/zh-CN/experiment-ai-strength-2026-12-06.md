@@ -713,6 +713,7 @@ release `7716163846893833518`，status finished，默认对手 Gen5（big4 权�
 
 ### 22.4 环境改动（记录）
 
-- 新增 `D:\Duobao-workpalce\models\Qwen2.5-3B-Instruct`（5.9 GB，ModelScope 下载，12.6 MB/s）
+- 新增 `models\Qwen2.5-3B-Instruct`（5.9 GB，ModelScope 下载，12.6 MB/s）
 - `transformers` 升到 5.26 后会在加载时联网取 `kernels-community/rotary`（国内不通），**已降到 4.46.3**
 - 新增 `accelerate`；`_arena.py` 的采样改用 `torch.manual_seed`（4.46 不认 `generator=` 参数）
+

@@ -7,7 +7,7 @@
 
 ## 000 · 研究口径（定下来就不再改）
 
-- 项目位置：`D:\Duobao-workpalce\yiyou\buckshot-roulette`
+- 项目位置：`buckshot-roulette`
 - 规则引擎（权威）：`game.py`，页面 `page_template.html` 与之逐条对齐（HP 7、装填 3–7 发、每次发 2 道具、上限 4）
 - 现役最强：Gen5 = `runs/big4/agent.pt`，55 维观察 / hidden 192 / 2 残差块 / 207,084 参数
 - 评测基准：对 `expert`（手写规则）胜率；补充基准：头对头自打、人类代理阶梯、无道具子局精确解
@@ -615,3 +615,4 @@ Gen5 的可利用度是 **+19.2pp**，说明差距是真的，那就值得把整
 - 体积 1,434,475 字节（旧版 853 KB → 多了 Gen6 那份 530 KB 权重）
 
 发布：release `7717288474718637349`，`status=finished`，线上仍 `app_17kazn78tc4`。
+
